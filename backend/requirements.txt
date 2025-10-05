@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+# Add ML dependencies here, needed later for the actual models:
+scikit-learn
+torch
+transformers
+pillow

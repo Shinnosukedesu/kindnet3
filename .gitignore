@@ -1,0 +1,10 @@
+# Node.js / Frontend
+node_modules
+dist
+.env
+
+# Python / Backend
+_pycache_/
+*.pyc
+.venv
+.vscode
